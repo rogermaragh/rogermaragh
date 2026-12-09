@@ -23,29 +23,29 @@ Checks page responses and US App Store listings. They do not verify sign-in, pay
 | | App | Status | Details |
 |:-:|---|---|---|
 | 📱 | [MacMagical](https://apps.apple.com/us/app/macmagical/id6738878207) | 🟢 Listed in US App Store | Version 1.0 · ★ 5.0 (5 ratings) |
-| 📈 | [MarketLens: Market Scanner](https://apps.apple.com/us/app/marketlens-market-scanner/id6792598613) | 🟢 Listed in US App Store | Version 1.1.0 · no ratings yet |
+| 📈 | [MarketLens: Market Scanner](https://apps.apple.com/us/app/marketlens-market-scanner/id6792598613) | 🟢 Listed in US App Store | Version 1.0.7 · no ratings yet |
 | 🎮 | [Pip’s Market Munch](https://apps.apple.com/us/app/pips-market-munch/id6806082015) | 🟢 Listed in US App Store | Version 1.0 · no ratings yet |
 
 #### Websites
 
 | | Website | Status | Details |
 |:-:|---|---|---|
-| 🎟️ | [RoutedData.com](https://routeddata.com/) | 🟢 Responding | Answers in 0.7 s |
+| 🎟️ | [RoutedData.com](https://routeddata.com/) | 🟢 Responding | Answers in 4.6 s |
 | 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.2 s |
 | 👤 | [rogermaragh.com](https://rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
 | 🏠 | [www.rogermaragh.com](https://www.rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
 | 📰 | [BrowardLocals.com](https://browardlocals.com/) | 🟢 Responding | Answers in 0.4 s |
 | 🌱 | [Shakeshoes.com (Genesis)](https://shakeshoes.com/) | 🟢 Responding | Answers in 0.4 s |
-| ✨ | [XYZYō — Sage collection](https://xyzyo.com/) | 🟢 Responding | Answers in 0.2 s |
+| ✨ | [XYZYō — Sage collection](https://xyzyo.com/) | 🟢 Responding | Answers in 0.4 s |
 | 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.2 s |
-| 💻 | [MagicalPC.com](https://magicalpc.com/) | 🟢 Responding | Answers in 0.2 s |
-| ❤️ | [Love1Tech.com](https://love1tech.com/) | 🟢 Responding | Answers in 0.1 s |
+| 💻 | [MagicalPC.com](https://magicalpc.com/) | 🟢 Responding | Answers in 0.1 s |
+| ❤️ | [Love1Tech.com](https://love1tech.com/) | 🟢 Responding | Answers in 0.2 s |
 | 🧊 | [Xerokewl.io](https://xerokewl.io/) | 🟢 Responding | Answers in 0.1 s |
 | 🧑‍💻 | [RajhMiraj.com](https://rajhmiraj.com/) | 🟢 Responding | Answers in 0.2 s |
 | 🧠 | [MetaSage.com](https://metasage.com/) | 🟢 Responding | Answers in 0.1 s |
 
-<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 8, 2026, 00:47 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
-<!-- live-status:sig=9977a5497232 updated=2026-12-08T00:47Z -->
+<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 9, 2026, 00:47 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
+<!-- live-status:sig=908b6c55a389 updated=2026-12-09T00:47Z -->
 <!-- live-status:end -->
 
 ## Genesis guided coaching
