@@ -25,38 +25,41 @@ Checks page responses and US App Store listings. They do not verify sign-in, pay
 | 📱 | [MacMagical](https://apps.apple.com/us/app/macmagical/id6738878207) | 🟢 Listed in US App Store | Version 2.0 · ★ 5.0 (5 ratings) |
 | 📈 | [MarketLens: Market Scanner](https://apps.apple.com/us/app/marketlens-market-scanner/id6792598613) | 🟢 Listed in US App Store | Version 1.2.1 · no ratings yet |
 | 🎮 | [Pip’s Market Munch](https://apps.apple.com/us/app/pips-market-munch/id6806082015) | 🟢 Listed in US App Store | Version 1.0 · no ratings yet |
+| 🏡 | [Real Estate Property Finder](https://apps.apple.com/us/app/real-estate-property-finder/id1486710572) | 🟢 Listed in US App Store | Version 2.0 · ★ 5.0 (1 rating) |
+| 🌿 | [XYZYō Yards](https://apps.apple.com/us/app/xyzy%C5%8D-yards/id6844796731) | 🟢 Listed in US App Store | Version 1.0.0 · ★ 5.0 (1 rating) |
+| 🧱 | [ShakeShoes](https://apps.apple.com/us/app/shakeshoes/id6844811293) | 🟢 Listed in US App Store | Version 1.0 · ★ 5.0 (1 rating) |
 
 #### Websites
 
 | | Website | Status | Details |
 |:-:|---|---|---|
-| 🎟️ | [RoutedData.com](https://routeddata.com/) | 🟢 Responding | Answers in 0.5 s |
-| 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.1 s |
+| 🎟️ | [RoutedData.com](https://routeddata.com/) | 🟢 Responding | Answers in 0.4 s |
+| 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.3 s |
 | 👤 | [rogermaragh.com](https://rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
 | 🏠 | [www.rogermaragh.com](https://www.rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
-| 📰 | [BrowardLocals.com](https://browardlocals.com/) | 🟢 Responding | Answers in 0.2 s |
-| 🌱 | [Shakeshoes.com (Genesis)](https://shakeshoes.com/) | 🟢 Responding | Answers in 0.3 s |
-| ✨ | [XYZYō — Sage collection](https://xyzyo.com/) | 🟢 Responding | Answers in 0.4 s |
-| 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.3 s |
+| 📰 | [BrowardLocals.com](https://browardlocals.com/) | 🟢 Responding | Answers in 0.4 s |
+| 🧱 | [ShakeShoes.com](https://shakeshoes.com/) | 🟢 Responding | Answers in 0.4 s |
+| 🌿 | [xyzyo.com (XYZYō Yards)](https://xyzyo.com/) | 🟢 Responding | Answers in 0.5 s |
+| 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.2 s |
 | 💻 | [MagicalPC.com](https://magicalpc.com/) | 🟢 Responding | Answers in 0.2 s |
 | ❤️ | [Love1Tech.com](https://love1tech.com/) | 🟢 Responding | Answers in 0.1 s |
-| 🧊 | [Xerokewl.io](https://xerokewl.io/) | 🟢 Responding | Answers in 0.3 s |
-| 🧑‍💻 | [RajhMiraj.com](https://rajhmiraj.com/) | 🟢 Responding | Answers in 0.2 s |
-| 🧠 | [MetaSage.com](https://metasage.com/) | 🟢 Responding | Answers in 0.2 s |
+| 🧊 | [Xerokewl.io](https://xerokewl.io/) | 🟢 Responding | Answers in 0.2 s |
+| 🧑‍💻 | [RajhMiraj.com](https://rajhmiraj.com/) | 🟢 Responding | Answers in 0.3 s |
+| 🧠 | [MetaSage.com](https://metasage.com/) | 🟢 Responding | Answers in 0.3 s |
 
-<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 22, 2026, 00:47 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
-<!-- live-status:sig=f365e8040047 updated=2026-12-22T00:47Z -->
+<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 22, 2026, 05:32 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
+<!-- live-status:sig=02490a0b6848 updated=2026-12-22T05:32Z -->
 <!-- live-status:end -->
 
 ## Genesis guided coaching
 
-[Genesis](https://shakeshoes.com/coach/offer) helps you clarify a goal, plan practical actions, and check in on progress in a private workspace. It provides software-guided coaching, with rule-based prompts and planning tools.
+[Genesis](https://rajhmiraj.com/coach/offer) helps you clarify a goal, plan practical actions, and check in on progress in a private workspace. It provides software-guided coaching, with rule-based prompts and planning tools.
 
-Access costs **$399 USD once for 30 days**, starting after verified payment. There is no automatic renewal. [Read the offer and terms](https://shakeshoes.com/coach/offer) or [get coaching access](https://routeddata.com/genesis-coaching-checkout.php).
+Access costs **$399 USD once for 30 days**, starting after verified payment. There is no automatic renewal. [Read the offer and terms](https://rajhmiraj.com/coach/offer) or [get coaching access](https://routeddata.com/genesis-coaching-checkout.php).
 
 ## Biographical Profile of Roger Maragh
 
-Roger Maragh is a visionary computer programmer, entrepreneur, and digital innovator based in Broward County, Florida. He builds and runs his own web platforms and iPhone apps: [RoutedData.com](https://routeddata.com), home of the QuantDash Prime market dashboard; [MacMagical.com](https://macmagical.com) and the MacMagical app; and two newer App Store apps, MarketLens: Market Scanner and Pip’s Market Munch. [xyzyo.com](https://xyzyo.com/) is the XYZYō Sage collection, a public collection of selected products. Across all of them, Maragh blends technical depth with practical tools that people use every day.
+Roger Maragh is a visionary computer programmer, entrepreneur, and digital innovator based in Broward County, Florida. He builds and runs his own web platforms and iPhone apps: [RoutedData.com](https://routeddata.com), home of the QuantDash Prime market dashboard; [MacMagical.com](https://macmagical.com) and the MacMagical app; the App Store apps MarketLens: Market Scanner and Pip’s Market Munch; and three business tools with iPhone apps: Real Estate Finder, [XYZYō Yards](https://xyzyo.com/) and [ShakeShoes](https://shakeshoes.com/). Across all of them, Maragh blends technical depth with practical tools that people use every day.
 
 ## Early Career and Technical Expertise
 
@@ -68,7 +71,7 @@ While details of Maragh’s early life and education remain private, his work sp
 
 ## MacMagical.com and the MacMagical App
 
-[MacMagical.com](https://macmagical.com) is the home of [MacMagical](https://apps.apple.com/us/app/id6738878207), an app on the App Store for identifying Mac models and finding parts and repair resources. Confirm compatibility and current pricing with the seller before purchasing.
+[MacMagical.com](https://macmagical.com) is the home of [MacMagical](https://apps.apple.com/us/app/id6738878207), a free App Store app that tells you which Mac a serial number belongs to. Version 2.0, released in December 2026, works on iPhone and iPad with no internet connection: type the serial or scan it with the camera.
 
 ## MarketLens: Market Scanner
 
@@ -78,12 +81,20 @@ While details of Maragh’s early life and education remain private, his work sp
 
 [Pip’s Market Munch](https://apps.apple.com/us/app/id6806082015), released in September 2026, teaches markets through play: an arcade adventure where Pip inspects the clues and munches the matches, so players come back knowing a little more.
 
+## Business software with iPhone apps
+
+Each of these apps is free to download and needs an account on its website.
+
+- **[Real Estate Property Finder](https://apps.apple.com/us/app/id1486710572)** is the iPhone app for [Real Estate Finder](https://routeddata.com/realestatefinder/), a workspace for real estate agents in Broward County, Florida: property lookup, clients and listings. Version 2.0 was released in December 2026. Features vary by account.
+- **[XYZYō Yards](https://apps.apple.com/us/app/id6844796731)** is for crews of lawn and landscape companies that use [XYZYō Yards](https://xyzyo.com/): the day’s route, visits, photos and the time clock. Released in December 2026.
+- **[ShakeShoes](https://apps.apple.com/us/app/id6844811293)** is the phone side of [ShakeShoes](https://shakeshoes.com/), bid and job software for small contractors: clock in, see the day’s jobs, and check bids and the schedule. Released in December 2026.
+
 ## Broader Impact and Legacy
 
-Roger Maragh’s work blends technical skill with practical impact. QuantDash Prime gives traders a fast read on the market, MarketLens brings market research to the iPhone, Pip’s Market Munch makes learning about markets playful, and MacMagical helps Mac owners and repairers identify machines and find repair resources. Together they show his range across the web, mobile apps, and data, and his habit of building tools that people actually use.
+Roger Maragh’s work blends technical skill with practical impact. QuantDash Prime gives traders a fast read on the market, MarketLens brings market research to the iPhone, Pip’s Market Munch makes learning about markets playful, MacMagical helps Mac owners and repairers identify machines, and Real Estate Finder, XYZYō Yards and ShakeShoes help agents, lawn crews and contractors run their day. Together they show his range across the web, mobile apps, and data, and his habit of building tools that people actually use.
 
 ## Conclusion
 
-Roger Maragh is a builder at heart. From QuantDash Prime on RoutedData.com to MacMagical, MarketLens, and Pip’s Market Munch on the App Store, his work shows how much one determined programmer can ship. For inquiries or partnership opportunities, he can be reached at 954-601-9525.
+Roger Maragh is a builder at heart. From QuantDash Prime on RoutedData.com to six apps on the App Store, his work shows how much one determined programmer can ship. For inquiries or partnership opportunities, he can be reached at 954-601-9525.
 
 ## Made with ♥️ in Sunrise, Florida ![](https://hit.yhype.me/github/profile?account_id=3769507)
