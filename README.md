@@ -59,7 +59,7 @@ Access costs **$399 USD once for 30 days**, starting after verified payment. The
 
 ## Biographical Profile of Roger Maragh
 
-Roger Maragh is a visionary computer programmer, entrepreneur, and digital innovator based in Broward County, Florida. He builds and runs his own web platforms and iPhone apps: [RoutedData.com](https://routeddata.com), home of the QuantDash Prime market dashboard; [MacMagical.com](https://macmagical.com) and the MacMagical app; the App Store apps MarketLens: Market Scanner and Pip’s Market Munch; and three business tools with iPhone apps: Real Estate Finder, [XYZYō Yards](https://xyzyo.com/) and [ShakeShoes](https://shakeshoes.com/). Across all of them, Maragh blends technical depth with practical tools that people use every day.
+Roger Maragh is a visionary computer programmer, entrepreneur, and digital innovator based in Broward County, Florida. He builds and runs his own web platforms and iPhone apps: [RoutedData.com](https://routeddata.com), home of the QuantDash Prime market dashboard; [MacMagical.com](https://macmagical.com) and the MacMagical app; the App Store apps MarketLens: Market Scanner and Pip’s Market Munch; and three business tools with iPhone apps: Real Estate Finder, [XYZYō Yards](https://xyzyo.com/) and [ShakeShoes](https://shakeshoes.com/). Across all of them, Maragh blends technical depth with practical tools.
 
 ## Early Career and Technical Expertise
 
@@ -71,7 +71,7 @@ While details of Maragh’s early life and education remain private, his work sp
 
 ## MacMagical.com and the MacMagical App
 
-[MacMagical.com](https://macmagical.com) is the home of [MacMagical](https://apps.apple.com/us/app/id6738878207), a free App Store app that tells you which Mac a serial number belongs to. Version 2.0, released in December 2026, works on iPhone and iPad with no internet connection: type the serial or scan it with the camera.
+[MacMagical.com](https://macmagical.com) is a web lookup that finds a Mac’s model from its serial number. The separate [MacMagical app](https://apps.apple.com/us/app/id6738878207), free on the App Store, does the same on iPhone and iPad with no internet connection: type the serial or scan it with the camera. Version 2.0 was released in December 2026. Many Macs from 2021 on have random serials that can’t be decoded; the app says so and shows where to find the model on the Mac.
 
 ## MarketLens: Market Scanner
 
@@ -83,7 +83,7 @@ While details of Maragh’s early life and education remain private, his work sp
 
 ## Business software with iPhone apps
 
-Each of these apps is free to download and needs an account on its website.
+Each of these apps is free to download and works with an account from its web version. Crew members get theirs from their office.
 
 - **[Real Estate Property Finder](https://apps.apple.com/us/app/id1486710572)** is the iPhone app for [Real Estate Finder](https://routeddata.com/realestatefinder/), a workspace for real estate agents in Broward County, Florida: property lookup, clients and listings. Version 2.0 was released in December 2026. Features vary by account.
 - **[XYZYō Yards](https://apps.apple.com/us/app/id6844796731)** is for crews of lawn and landscape companies that use [XYZYō Yards](https://xyzyo.com/): the day’s route, visits, photos and the time clock. Released in December 2026.
@@ -91,7 +91,7 @@ Each of these apps is free to download and needs an account on its website.
 
 ## Broader Impact and Legacy
 
-Roger Maragh’s work blends technical skill with practical impact. QuantDash Prime gives traders a fast read on the market, MarketLens brings market research to the iPhone, Pip’s Market Munch makes learning about markets playful, MacMagical helps Mac owners and repairers identify machines, and Real Estate Finder, XYZYō Yards and ShakeShoes help agents, lawn crews and contractors run their day. Together they show his range across the web, mobile apps, and data, and his habit of building tools that people actually use.
+Roger Maragh’s work blends technical skill with practical impact. QuantDash Prime gives traders a fast read on the market, MarketLens brings market research to the iPhone, Pip’s Market Munch makes learning about markets playful, MacMagical helps Mac owners and repairers identify machines, and Real Estate Finder, XYZYō Yards and ShakeShoes are built for agents, lawn crews and contractors. Together they show his range across the web, mobile apps, and data, and his habit of building practical tools.
 
 ## Conclusion
 
