@@ -239,8 +239,8 @@ class RegistryTest(unittest.TestCase):
         domains = [row['domain'] for row in rows if 'domain' in row]
         self.assertEqual(domains, [
             'routeddata.com', 'macmagical.com', 'rogermaragh.com',
-            'www.rogermaragh.com', 'browardlocals.com', 'shakeshoes.com', 'xyzyo.com',
-            'ninefifo.com', 'magicalpc.com', 'love1tech.com', 'xerokewl.io',
+            'www.rogermaragh.com', 'treohfi.com', 'browardlocals.com', 'shakeshoes.com', 'xyzyo.com',
+            'ninefifo.com', 'magicalpc.com', 'love1tech.com', 'giftsforyourlove.com', 'xerokewl.io',
             'rajhmiraj.com', 'metasage.com',
         ])
         self.assertEqual(len({row['name'] for row in rows}), len(rows))
