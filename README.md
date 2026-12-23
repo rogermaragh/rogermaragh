@@ -28,30 +28,30 @@ Checks page responses and US App Store listings. They do not verify sign-in, pay
 | 🎵 | [Resonance Tones & Visuals](https://apps.apple.com/us/app/resonance-tones-visuals/id6850011185) | 🟢 Listed in US App Store | Version 1.2.1 · no ratings yet |
 | 🏡 | [Real Estate Property Finder](https://apps.apple.com/us/app/real-estate-property-finder/id1486710572) | 🟢 Listed in US App Store | Version 2.0 · ★ 5.0 (1 rating) |
 | 🌿 | [XYZYō Yards](https://apps.apple.com/us/app/xyzy%C5%8D-yards/id6844796731) | 🟢 Listed in US App Store | Version 1.0.0 · ★ 5.0 (1 rating) |
-| 🧱 | [ShakeShoes](https://apps.apple.com/us/app/shakeshoes/id6844811293) | 🟢 Listed in US App Store | Version 1.0 · ★ 5.0 (1 rating) |
+| 🧱 | [ShakeShoes](https://apps.apple.com/us/app/shakeshoes/id6844811293) | 🟢 Listed in US App Store | Version 1.0.1 · ★ 5.0 (1 rating) |
 
 #### Websites
 
 | | Website | Status | Details |
 |:-:|---|---|---|
 | 🎟️ | [RoutedData.com](https://routeddata.com/) | 🟢 Responding | Answers in 1.5 s |
-| 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.1 s |
+| 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.3 s |
 | 👤 | [rogermaragh.com](https://rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
 | 🏠 | [www.rogermaragh.com](https://www.rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
-| 📲 | [treohfi.com](https://treohfi.com/) | 🟢 Responding | Answers in 0.1 s |
+| 📲 | [treohfi.com](https://treohfi.com/) | 🟢 Responding | Answers in 0.3 s |
 | 📰 | [BrowardLocals.com](https://browardlocals.com/) | 🟢 Responding | Answers in 0.3 s |
 | 🧱 | [ShakeShoes.com](https://shakeshoes.com/) | 🟢 Responding | Answers in 0.3 s |
-| 🌿 | [xyzyo.com (XYZYō Yards)](https://xyzyo.com/) | 🟢 Responding | Answers in 0.2 s |
+| 🌿 | [xyzyo.com (XYZYō Yards)](https://xyzyo.com/) | 🟢 Responding | Answers in 0.4 s |
 | 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.1 s |
 | 💻 | [MagicalPC.com](https://magicalpc.com/) | 🟢 Responding | Answers in 0.1 s |
-| ❤️ | [Love1Tech.com](https://love1tech.com/) | 🟢 Responding | Answers in 0.2 s |
+| ❤️ | [Love1Tech.com](https://love1tech.com/) | 🟢 Responding | Answers in 0.1 s |
 | 🎁 | [GiftsForYourLove.com](https://giftsforyourlove.com/) | 🟢 Responding | Answers in 0.1 s |
 | 🧊 | [Xerokewl.io](https://xerokewl.io/) | 🟢 Responding | Answers in 0.1 s |
-| 🧑‍💻 | [RajhMiraj.com](https://rajhmiraj.com/) | 🟢 Responding | Answers in 0.1 s |
+| 🧑‍💻 | [RajhMiraj.com](https://rajhmiraj.com/) | 🟢 Responding | Answers in 0.3 s |
 | 🧠 | [MetaSage.com](https://metasage.com/) | 🟢 Responding | Answers in 0.1 s |
 
-<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 23, 2026, 02:47 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
-<!-- live-status:sig=dca049fc8e9a updated=2026-12-23T02:47Z -->
+<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 23, 2026, 03:47 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
+<!-- live-status:sig=46fd6c904bb2 updated=2026-12-23T03:47Z -->
 <!-- live-status:end -->
 
 ## Genesis guided coaching
