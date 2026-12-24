@@ -34,15 +34,15 @@ Checks page responses and US App Store listings. They do not verify sign-in, pay
 
 | | Website | Status | Details |
 |:-:|---|---|---|
-| 🎟️ | [RoutedData.com](https://routeddata.com/) | 🟢 Responding | Answers in 1.7 s |
-| 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.2 s |
+| 🎟️ | [RoutedData.com](https://routeddata.com/) | 🟢 Responding | Answers in 1.6 s |
+| 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.3 s |
 | 👤 | [rogermaragh.com](https://rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
 | 🏠 | [www.rogermaragh.com](https://www.rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
 | 📲 | [treohfi.com](https://treohfi.com/) | 🟢 Responding | Answers in 0.3 s |
 | 📰 | [BrowardLocals.com](https://browardlocals.com/) | 🟢 Responding | Answers in 0.4 s |
 | 🧱 | [ShakeShoes.com](https://shakeshoes.com/) | 🟢 Responding | Answers in 0.4 s |
-| 🌿 | [xyzyo.com (XYZYō Yards)](https://xyzyo.com/) | 🟢 Responding | Answers in 0.5 s |
-| 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.2 s |
+| 🌿 | [xyzyo.com (XYZYō Yards)](https://xyzyo.com/) | 🟢 Responding | Answers in 0.4 s |
+| 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.1 s |
 | 💻 | [MagicalPC.com](https://magicalpc.com/) | 🟢 Responding | Answers in 0.1 s |
 | ❤️ | [Love1Tech.com](https://love1tech.com/) | 🟢 Responding | Answers in 0.1 s |
 | 🎁 | [GiftsForYourLove.com](https://giftsforyourlove.com/) | 🟢 Responding | Answers in 0.1 s |
@@ -50,8 +50,8 @@ Checks page responses and US App Store listings. They do not verify sign-in, pay
 | 🧑‍💻 | [RajhMiraj.com](https://rajhmiraj.com/) | 🟢 Responding | Answers in 0.2 s |
 | 🧠 | [MetaSage.com](https://metasage.com/) | 🟢 Responding | Answers in 0.1 s |
 
-<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 23, 2026, 11:47 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
-<!-- live-status:sig=46fd6c904bb2 updated=2026-12-23T11:47Z -->
+<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Dec 24, 2026, 00:18 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
+<!-- live-status:sig=46fd6c904bb2 updated=2026-12-24T00:18Z -->
 <!-- live-status:end -->
 
 ## Genesis guided coaching
