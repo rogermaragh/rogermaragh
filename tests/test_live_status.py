@@ -321,6 +321,7 @@ class RegistryTest(unittest.TestCase):
             ('🎮', 'Pip’s Market Munch', 6806082015),
             ('🎵', 'Resonance Tones & Visuals', 6850011185),
             ('📖', 'XeroKewl', 6852250830),
+            ('🍽️', 'Save Me a Plate', 6852455114),
             ('🏡', 'Real Estate Property Finder', 1486710572),
             ('🌿', 'XYZYō Yards', 6844796731),
             ('🧱', 'ShakeShoes', 6844811293),
