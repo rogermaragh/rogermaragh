@@ -7,7 +7,7 @@
 
 I like programming languages, and I use a lot of them: Swift for the phone, C and x64 assembly for Windows, Python and PHP on the servers, JavaScript in the browser.
 
-**[My website](https://www.rogermaragh.com)** · **[All my apps](https://metasage.com/)** · **[QuantDash](https://routeddata.com/)** · 954-601-9525
+**[My website](https://www.rogermaragh.com)** · **[All my apps](https://metasage.com/)** · **[QuantDash](https://routeddata.com/)**<br>954-601-9525
 
 ## On the App Store
 
