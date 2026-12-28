@@ -1,115 +1,28 @@
 {
-  "about": "Rows of the Live status table in README.md, checked every hour by scripts/live_status.py. A row is a site (domain) or an App Store app (app_store_id). Public information only.",
+  "about": "Rows of the Live status table in README.md, checked every hour by scripts/live_status.py. A row is a site (domain) or an App Store app (app_store_id). Public information only. An app row's \"card\" is its picture on the page: short name, one line, file name (icon in art/icons).",
   "rows": [
-    {
-      "icon": "🎟️",
-      "name": "RoutedData.com",
-      "domain": "routeddata.com"
-    },
-    {
-      "icon": "🪄",
-      "name": "MacMagical.com",
-      "domain": "macmagical.com"
-    },
-    {
-      "icon": "📱",
-      "name": "MacMagical",
-      "app_store_id": 6738878207
-    },
-    {
-      "icon": "📈",
-      "name": "MarketLens: Market Scanner",
-      "app_store_id": 6792598613
-    },
-    {
-      "icon": "🎮",
-      "name": "Pip’s Market Munch",
-      "app_store_id": 6806082015
-    },
-    {
-      "icon": "🎵",
-      "name": "Resonance Tones & Visuals",
-      "app_store_id": 6850011185
-    },
-    {
-      "icon": "🏡",
-      "name": "Real Estate Property Finder",
-      "app_store_id": 1486710572
-    },
-    {
-      "icon": "🌿",
-      "name": "XYZYō Yards",
-      "app_store_id": 6844796731
-    },
-    {
-      "icon": "🧱",
-      "name": "ShakeShoes",
-      "app_store_id": 6844811293
-    },
-    {
-      "icon": "👤",
-      "name": "rogermaragh.com",
-      "domain": "rogermaragh.com"
-    },
-    {
-      "icon": "🏠",
-      "name": "www.rogermaragh.com",
-      "domain": "www.rogermaragh.com"
-    },
-    {
-      "icon": "📲",
-      "name": "treohfi.com",
-      "domain": "treohfi.com"
-    },
-    {
-      "icon": "📰",
-      "name": "BrowardLocals.com",
-      "domain": "browardlocals.com"
-    },
-    {
-      "icon": "🧱",
-      "name": "ShakeShoes.com",
-      "domain": "shakeshoes.com"
-    },
-    {
-      "icon": "🌿",
-      "name": "xyzyo.com (XYZYō Yards)",
-      "domain": "xyzyo.com"
-    },
-    {
-      "icon": "🌐",
-      "name": "NineFifo.com",
-      "domain": "ninefifo.com"
-    },
-    {
-      "icon": "💻",
-      "name": "MagicalPC.com",
-      "domain": "magicalpc.com"
-    },
-    {
-      "icon": "❤️",
-      "name": "Love1Tech.com",
-      "domain": "love1tech.com"
-    },
-    {
-      "icon": "🎁",
-      "name": "GiftsForYourLove.com",
-      "domain": "giftsforyourlove.com"
-    },
-    {
-      "icon": "🧊",
-      "name": "Xerokewl.io",
-      "domain": "xerokewl.io"
-    },
-    {
-      "icon": "🧑‍💻",
-      "name": "RajhMiraj.com",
-      "domain": "rajhmiraj.com"
-    },
-    {
-      "icon": "🧠",
-      "name": "MetaSage.com",
-      "domain": "metasage.com"
-    }
+    {"icon": "🎟️", "name": "RoutedData.com", "domain": "routeddata.com"},
+    {"icon": "🪄", "name": "MacMagical.com", "domain": "macmagical.com"},
+    {"icon": "📱", "name": "MacMagical", "app_store_id": 6738878207, "card": {"name": "MacMagical", "line": "Finds a Mac’s model from its serial number", "slug": "macmagical"}},
+    {"icon": "📈", "name": "MarketLens: Market Scanner", "app_store_id": 6792598613, "card": {"name": "MarketLens", "line": "Reads the U.S. market and shows the evidence", "slug": "marketlens"}},
+    {"icon": "🎮", "name": "Pip’s Market Munch", "app_store_id": 6806082015, "card": {"name": "Pip’s Market Munch", "line": "An arcade game that teaches how markets work", "slug": "market-munch"}},
+    {"icon": "🎵", "name": "Resonance Tones & Visuals", "app_store_id": 6850011185, "card": {"name": "Resonance", "line": "Tones with live visuals, playlists and a timer", "slug": "resonance"}},
+    {"icon": "📖", "name": "XeroKewl", "app_store_id": 6852250830, "card": {"name": "XeroKewl", "line": "Bolds the start of words as you read in Safari", "slug": "xerokewl"}},
+    {"icon": "🏡", "name": "Real Estate Property Finder", "app_store_id": 1486710572, "card": {"name": "Real Estate Property Finder", "line": "Property lookup and clients for agents", "slug": "real-estate"}},
+    {"icon": "🌿", "name": "XYZYō Yards", "app_store_id": 6844796731, "card": {"name": "XYZYō Yards", "line": "Routes, visits and time clock for lawn crews", "slug": "yards"}},
+    {"icon": "🧱", "name": "ShakeShoes", "app_store_id": 6844811293, "card": {"name": "ShakeShoes", "line": "Bids, jobs and time clock for contractors", "slug": "shakeshoes"}},
+    {"icon": "👤", "name": "rogermaragh.com", "domain": "rogermaragh.com"},
+    {"icon": "🏠", "name": "www.rogermaragh.com", "domain": "www.rogermaragh.com"},
+    {"icon": "📲", "name": "treohfi.com", "domain": "treohfi.com"},
+    {"icon": "📰", "name": "BrowardLocals.com", "domain": "browardlocals.com"},
+    {"icon": "🧱", "name": "ShakeShoes.com", "domain": "shakeshoes.com"},
+    {"icon": "🌿", "name": "xyzyo.com (XYZYō Yards)", "domain": "xyzyo.com"},
+    {"icon": "🌐", "name": "NineFifo.com", "domain": "ninefifo.com"},
+    {"icon": "💻", "name": "MagicalPC.com", "domain": "magicalpc.com"},
+    {"icon": "❤️", "name": "Love1Tech.com", "domain": "love1tech.com"},
+    {"icon": "🎁", "name": "GiftsForYourLove.com", "domain": "giftsforyourlove.com"},
+    {"icon": "🧊", "name": "Xerokewl.io", "domain": "xerokewl.io"},
+    {"icon": "🧑‍💻", "name": "RajhMiraj.com", "domain": "rajhmiraj.com"},
+    {"icon": "🧠", "name": "MetaSage.com", "domain": "metasage.com"}
   ]
 }

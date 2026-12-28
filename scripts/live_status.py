@@ -7,7 +7,7 @@ means the domain forwards) or an App Store app ("app_store_id": Apple's public l
 Standard library only; no tokens, no secrets. The block is rewritten only when a row's status
 changes, or once a UTC day so the "updated" date shows the checker is still running.
 
-    python3 scripts/live_status.py [README.md] [--config live-status.json] [--dry-run]
+    python3 scripts/live_status.py [README.md] [--config live-status.json] [--art art] [--dry-run]
 
 Exit 0 when checks completed, 1 when Apple lookup is unavailable, 2 on bad input.
 """
@@ -23,6 +23,8 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+import profile_art
 
 START, END = '<!-- live-status:start -->', '<!-- live-status:end -->'
 REPO = 'https://github.com/rogermaragh/rogermaragh'
@@ -180,7 +182,10 @@ def check_app(app_id, lookup=app_lookup):
     stars = float(rec.get('averageUserRating') or 0)
     rating = '★ %.1f (%d rating%s)' % (stars, n, '' if n == 1 else 's') if n else 'no ratings yet'
     link = (rec.get('trackViewUrl') or '').split('?')[0] or 'https://apps.apple.com/us/app/id%d' % int(app_id)
-    return result('app', 'Version %s · %s' % (version, rating), link, 'app:%s:%.1f:%d' % (version, stars, n))
+    price = rec.get('formattedPrice') or ''
+    r = result('app', 'Version %s · %s' % (version, rating), link, 'app:%s:%.1f:%d:%s' % (version, stars, n, price))
+    r['app'] = {'price': price, 'version': version, 'rating': stars, 'count': n}      # for the page's app cards
+    return r
 
 
 def render(rows, results, now, sig):
@@ -209,7 +214,7 @@ def update(text, rows, results, now):
     m = re.search(re.escape(START) + r'.*?' + re.escape(END), text, re.S)
     if not m:
         raise ValueError('README.md has no %s … %s block' % (START, END))
-    sig = hashlib.sha1(json.dumps(['availability-v3', *[r['sig'] for r in results]]).encode()).hexdigest()[:12]
+    sig = hashlib.sha1(json.dumps(['availability-v4', *[r['sig'] for r in results]]).encode()).hexdigest()[:12]
     old = re.search(r'live-status:sig=(\w+) updated=(\d{4}-\d{2}-\d{2})', m.group(0))
     if old and old.group(1) == sig and old.group(2) == now.strftime('%Y-%m-%d'):
         return text, False
@@ -221,6 +226,7 @@ def main(argv=None, get=http_get, lookup=app_lookup, now=None, sleep=time.sleep)
     ap.add_argument('readme', nargs='?', default='README.md')
     ap.add_argument('--config', default='live-status.json')
     ap.add_argument('--dry-run', action='store_true', help='print the block, change nothing')
+    ap.add_argument('--art', metavar='DIR', help='also draw the page\'s pictures there when the block changes')
     a = ap.parse_args(argv)
     try:
         with open(a.config, encoding='utf-8') as f:
@@ -259,6 +265,8 @@ def main(argv=None, get=http_get, lookup=app_lookup, now=None, sleep=time.sleep)
         print(render(rows, results, now, 'dry-run'))
         return 0
     if changed:
+        if a.art:
+            profile_art.draw(rows, results, now, a.art)      # first: if drawing fails, README.md stays as it was
         with open(a.readme, 'w', encoding='utf-8') as f:
             f.write(new)
     print('README.md %s' % ('updated' if changed else 'unchanged (nothing new today)'))

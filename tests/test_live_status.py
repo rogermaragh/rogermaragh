@@ -7,6 +7,7 @@ http://www forwarding).
 import datetime as dt
 import json
 import os
+import re
 from pathlib import Path
 import socket
 import ssl
@@ -14,9 +15,11 @@ import sys
 import tempfile
 import unittest
 import urllib.error
+import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import live_status as ls  # noqa: E402
+import profile_art  # noqa: E402
 
 DNS = urllib.error.URLError(socket.gaierror(8, 'nodename nor servname provided'))
 TIMEOUT = urllib.error.URLError(socket.timeout('timed out'))
@@ -232,6 +235,68 @@ class ReadmeTest(unittest.TestCase):
         self.assertEqual(self.run_at(dt.datetime(2026, 9, 27, tzinfo=dt.timezone.utc))[0], 2)
 
 
+class ArtTest(unittest.TestCase):
+    """The pictures: every one GitHub will be asked for exists, is safe to show, and says what the checks found."""
+    ROOT = Path(__file__).resolve().parents[1]
+    NOW = dt.datetime(2026, 12, 28, 5, 10, tzinfo=dt.timezone.utc)
+
+    def setUp(self):
+        self.rows = json.loads((self.ROOT / 'live-status.json').read_text(encoding='utf-8'))['rows']
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+
+    def draw(self, change=None, out='a'):
+        rec = {'version': '3.1', 'formattedPrice': '$1.99', 'averageUserRating': 4.5, 'userRatingCount': 7}
+        results = [ls.check_app(r['app_store_id'], lambda i: rec) if 'app_store_id' in r
+                   else ls.result('up', 'Answers in 0.3 s', 'https://x.test/', 'up') for r in self.rows]
+        for name, res in (change or {}).items():
+            results[[r['name'] for r in self.rows].index(name)] = res
+        d = Path(self.tmp.name) / out
+        profile_art.draw(self.rows, results, self.NOW, d)
+        return {p.name: p.read_text(encoding='utf-8') for p in d.glob('*.svg')}
+
+    def test_every_picture_the_readme_names_is_drawn(self):
+        readme = (self.ROOT / 'README.md').read_text(encoding='utf-8')
+        named = set(re.findall(r'art/([\w-]+\.svg)', readme))
+        self.assertEqual(named, set(self.draw()))
+        for r in self.rows:
+            if 'card' in r:
+                self.assertIn('https://apps.apple.com/us/app/id%d' % r['app_store_id'], readme)
+                self.assertTrue((self.ROOT / 'art/icons' / ('%d.png' % r['app_store_id'])).is_file())
+
+    def test_pictures_are_well_formed_self_contained_and_have_no_script(self):
+        for name, svg in self.draw().items():
+            root = ET.fromstring(svg)
+            ids = {e.get('id') for e in root.iter() if e.get('id')}
+            for e in root.iter():
+                self.assertNotIn(e.tag.split('}')[-1], ('script', 'foreignObject', 'a'), name)
+                for k, v in e.attrib.items():
+                    if k.split('}')[-1] == 'href':
+                        self.assertTrue(v.startswith('data:image/') or v[1:] in ids, (name, v[:40]))
+            self.assertIn('prefers-reduced-motion', svg, name)
+            self.assertTrue(root.find('{http://www.w3.org/2000/svg}title').text, name)
+
+    def test_the_same_checks_draw_the_same_bytes(self):
+        self.assertEqual(self.draw(out='a'), self.draw(out='b'))
+
+    def test_trouble_is_shown_in_words(self):
+        down = ls.result('down', 'HTTP 503', None, 'down')
+        lock = ls.result('protected', 'HTTP 403; functionality unverified', 'https://x.test/', 'p')
+        gone = ls.check_app(1, lambda i: None)
+        art = self.draw({'MetaSage.com': down, 'NineFifo.com': lock, 'XeroKewl': gone})
+        title = ET.fromstring(art['sites-dark.svg'])[0].text
+        self.assertIn('MetaSage.com: down', title)
+        self.assertIn('NineFifo.com: restricted', title)
+        self.assertEqual(profile_art.headline([('a', 'ok', ''), ('b', 'fwd', ''), ('c', 'lock', ''), ('d', 'bad', '')]),
+                         '1 site answering, 1 forwarding, 1 restricted, 1 down')
+        self.assertNotEqual(art['app-xerokewl-light.svg'], self.draw(out='c')['app-xerokewl-light.svg'])
+
+    def test_every_letter_used_exists(self):
+        words = ''.join(r['name'] + ''.join(r.get('card', {}).values()) for r in self.rows)
+        for w in profile_art.G:
+            self.assertEqual({c for c in words if c not in profile_art.G[w]['g']} , set())
+
+
 class RegistryTest(unittest.TestCase):
     def test_public_live_registry_has_expected_domains(self):
         config = Path(__file__).resolve().parents[1] / 'live-status.json'
@@ -255,6 +320,7 @@ class RegistryTest(unittest.TestCase):
             ('📈', 'MarketLens: Market Scanner', 6792598613),
             ('🎮', 'Pip’s Market Munch', 6806082015),
             ('🎵', 'Resonance Tones & Visuals', 6850011185),
+            ('📖', 'XeroKewl', 6852250830),
             ('🏡', 'Real Estate Property Finder', 1486710572),
             ('🌿', 'XYZYō Yards', 6844796731),
             ('🧱', 'ShakeShoes', 6844811293),

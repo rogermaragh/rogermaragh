@@ -1,6 +1,6 @@
-# Keeps the "Live status" table in README.md current. Every hour it opens each site in
+# Keeps the "Live status" table and the pictures (art/) in README.md current. Every hour it opens each site in
 # live-status.json the way a visitor would and reads the App Store listing, then commits the
-# table only when something changed (or once a day, so the date shows it's still running).
+# result only when something changed (or once a day, so the date shows it's still running).
 # Public information only — no secrets. Script: scripts/live_status.py · tests: tests/.
 name: live status
 
@@ -27,13 +27,14 @@ jobs:
         run: python3 -m unittest discover -s tests -v
 
       - name: Check sites and apps
-        run: python3 scripts/live_status.py README.md
+        run: python3 scripts/live_status.py README.md --art art
 
-      - name: Commit when the table changed
+      - name: Commit when something changed
         run: |
-          if git diff --quiet README.md; then echo "No change."; exit 0; fi
+          git add README.md art
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -q -m "Live status: $(date -u '+%Y-%m-%d %H:%M') UTC" README.md
+          git commit -q -m "Live status: $(date -u '+%Y-%m-%d %H:%M') UTC"
           git pull -q --rebase
           git push -q
