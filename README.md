@@ -68,20 +68,20 @@ Checks page responses and US App Store listings. They do not verify sign-in, pay
 | 🪄 | [MacMagical.com](https://macmagical.com/) | 🟢 Responding | Answers in 0.1 s |
 | 👤 | [rogermaragh.com](https://rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
 | 🏠 | [www.rogermaragh.com](https://www.rogermaragh.com/) | 🟡 Forwards | To my App Store developer page |
-| 📲 | [treohfi.com](https://treohfi.com/) | 🟢 Responding | Answers in 0.1 s |
+| 📲 | [treohfi.com](https://treohfi.com/) | 🟢 Responding | Answers in 0.2 s |
 | 📰 | [BrowardLocals.com](https://browardlocals.com/) | 🟢 Responding | Answers in 0.2 s |
 | 🧱 | [ShakeShoes.com](https://shakeshoes.com/) | 🟢 Responding | Answers in 0.2 s |
 | 🌿 | [xyzyo.com (XYZYō Yards)](https://xyzyo.com/) | 🟢 Responding | Answers in 0.2 s |
-| 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.1 s |
+| 🌐 | [NineFifo.com](https://ninefifo.com/) | 🟢 Responding | Answers in 0.3 s |
 | 💻 | [MagicalPC.com](https://magicalpc.com/) | 🟢 Responding | Answers in 0.1 s |
 | ❤️ | [Love1Tech.com](https://love1tech.com/) | 🟢 Responding | Answers in 0.1 s |
-| 🎁 | [GiftsForYourLove.com](https://giftsforyourlove.com/) | 🟢 Responding | Answers in 0.1 s |
+| 🎁 | [GiftsForYourLove.com](https://giftsforyourlove.com/) | 🟢 Responding | Answers in 0.2 s |
 | 🧊 | [Xerokewl.io](https://xerokewl.io/) | 🟢 Responding | Answers in 0.1 s |
 | 🧑‍💻 | [RajhMiraj.com](https://rajhmiraj.com/) | 🟢 Responding | Answers in 0.2 s |
-| 🧠 | [MetaSage.com](https://metasage.com/) | 🟢 Responding | Answers in 0.1 s |
+| 🧠 | [MetaSage.com](https://metasage.com/) | 🟢 Responding | Answers in 0.2 s |
 
-<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Jan 1, 2027, 00:29 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
-<!-- live-status:sig=a94e8a2b064a updated=2027-01-01T00:29Z -->
+<sub>🕒 Checked every hour by a [GitHub Action](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml) · updated Jan 2, 2027, 00:47 UTC · [![live status](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml/badge.svg)](https://github.com/rogermaragh/rogermaragh/actions/workflows/live-status.yml)</sub>
+<!-- live-status:sig=a94e8a2b064a updated=2027-01-02T00:47Z -->
 <!-- live-status:end -->
 
 </details>
